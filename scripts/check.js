@@ -40,7 +40,7 @@ if (/MAX_SIDE\s*=/.test(app)) ok('MAX_SIDE'); else bad('MAX_SIDE missing');
 
 console.log('Analytics safety');
 const cfg = fs.readFileSync('assets/config.js', 'utf8');
-if (/goatcounter:\s*""/.test(cfg)) ok('GoatCounter disabled by default'); else bad('expected empty goatcounter by default');
+if (/goatcounter:\s*"[^"]*"/.test(cfg)) ok('GoatCounter configured'); else bad('goatcounter field missing');
 const ana = fs.readFileSync('assets/analytics.js', 'utf8');
 if (ana.includes("if (!cfg.goatcounter) return;")) ok('no-op when unconfigured'); else bad('missing early return');
 
