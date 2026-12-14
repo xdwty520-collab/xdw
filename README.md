@@ -1,5 +1,7 @@
 # CCD LAB
 
+[![CI](https://github.com/xdwty520-collab/xdw/actions/workflows/ci.yml/badge.svg)](https://github.com/xdwty520-collab/xdw/actions/workflows/ci.yml)
+
 > 2000 年代日系便携 CCD 卡片数码相机风格的**纯前端照片滤镜**。
 > 拖入一张照片，就能"冲洗"出机身闪光灯直打、彩色颗粒噪点、偏冷偏青的直出 JPEG 质感 —— 全部在浏览器本地完成，照片不会上传。
 

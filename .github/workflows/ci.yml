@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Static checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Syntax check (JS)
+        run: |
+          for f in assets/app.js assets/config.js assets/analytics.js; do
+            node --check "$f"
+            echo "OK $f"
+          done
+
+      - name: Project checks
+        run: node scripts/check.js
