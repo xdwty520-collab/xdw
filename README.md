@@ -94,3 +94,16 @@ Chrome / Edge / Safari / Firefox 最新版均可（依赖 Canvas 2D 与 CSS `cli
 ## License
 
 [MIT](LICENSE) © 2026 xdwty520-collab
+
+## 访问统计（可选）
+
+内置 [GoatCounter](https://www.goatcounter.com/) 集成（隐私友好、无 Cookie、免费）：
+
+1. 注册 GoatCounter 并新建站点，得到形如 `https://YOURCODE.goatcounter.com/count` 的地址
+2. 打开 `assets/config.js`，把地址填进 `goatcounter` 字段
+3. 提交推送，GitHub Pages 自动更新即可生效
+
+> 未填写时不会加载任何统计脚本，也不会发起任何网络请求。
+
+![访问统计徽章](https://hits.sh/github.com/xdwty520-collab/xdw.svg)
+
